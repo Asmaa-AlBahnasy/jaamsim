@@ -33,7 +33,7 @@ import javax.swing.JTextArea;
  */
 public class AboutBox extends JDialog {
 
-	public static final String softwareName = "JaamSim";
+	public static final String softwareName = "SymbioSim";
 	public static final String version = "2025-10";
 
 	public AboutBox() {
